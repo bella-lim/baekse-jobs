@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22",
- "count": 3244,
+ "updated_at": "2026-12-23",
+ "count": 3245,
  "jobs": [
   {
    "title": "우리동네어린이놀이터안전지킴이",
@@ -45341,7 +45341,7 @@
    "region_sigungu": "서울 종로구",
    "type": "취업알선형",
    "start_date": "2026-12-11",
-   "end_date": "2026-12-22",
+   "end_date": "",
    "salary": "시급 12,000원",
    "phone": "02-2088-3796",
    "url": "https://www.50plus.or.kr/in_appView.do?ANN_NO=2372",
@@ -45417,6 +45417,20 @@
    "url": "https://www.50plus.or.kr/in_appView.do?ANN_NO=2380",
    "source": "서울50플러스",
    "id": "senior-03244"
+  },
+  {
+   "title": "대왕기업(주) 성북구 법인택시 운전기사 모집 (성북·동대문·종로 거주자 우대·초보·경력 환영 / 월 250만원 ~ 500만원)",
+   "org": "대왕기업(주)",
+   "region_sido": "서울특별시",
+   "region_sigungu": "서울 성북구",
+   "type": "취업알선형",
+   "start_date": "2026-12-17",
+   "end_date": "2027-01-18",
+   "salary": "2500000",
+   "phone": "02-914-6744",
+   "url": "https://www.50plus.or.kr/in_appView.do?ANN_NO=2383",
+   "source": "서울50플러스",
+   "id": "senior-03245"
   }
  ]
 }
