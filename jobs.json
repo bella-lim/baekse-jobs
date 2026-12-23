@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23",
- "count": 3245,
+ "updated_at": "2026-12-24",
+ "count": 3247,
  "jobs": [
   {
    "title": "우리동네어린이놀이터안전지킴이",
@@ -45431,6 +45431,34 @@
    "url": "https://www.50plus.or.kr/in_appView.do?ANN_NO=2383",
    "source": "서울50플러스",
    "id": "senior-03245"
+  },
+  {
+   "title": "[종로구] 화동 인근 도서관 미화원 모집  1명 ",
+   "org": "(주)케이디텍",
+   "region_sido": "서울특별시",
+   "region_sigungu": "서울 종로구",
+   "type": "취업알선형",
+   "start_date": "2026-11-27",
+   "end_date": "2026-12-27",
+   "salary": "시급 10,700원",
+   "phone": "02-6096-6434",
+   "url": "https://www.50plus.or.kr/in_appView.do?ANN_NO=2340",
+   "source": "서울50플러스",
+   "id": "senior-03246"
+  },
+  {
+   "title": "조리사 구인",
+   "org": "새마음요양병원",
+   "region_sido": "서울특별시",
+   "region_sigungu": "서울 성북구",
+   "type": "취업알선형",
+   "start_date": "2026-07-22",
+   "end_date": "2026-12-31",
+   "salary": "협의후 결정",
+   "phone": "02-911-7115",
+   "url": "https://www.50plus.or.kr/in_appView.do?ANN_NO=1787",
+   "source": "서울50플러스",
+   "id": "senior-03247"
   }
  ]
 }
